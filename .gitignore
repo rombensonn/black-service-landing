@@ -1,0 +1,3 @@
+/storage/leads.csv
+/storage/*.lock
+.DS_Store
